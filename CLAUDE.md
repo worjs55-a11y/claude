@@ -4,12 +4,40 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Status
 
-This is a new, empty project directory. No codebase exists yet.
+Python development environment with debugging tools.
 
-## Next Steps
+## Environment
 
-When starting development:
-1. Initialize the project (e.g., `git init`, `npm init`, `python -m venv`, etc.)
-2. Add project-specific build and test commands to this file
-3. Document the architecture as it develops
-4. Update this file with relevant development workflows
+- **Python**: 3.14.2
+- **Package Manager**: pip 25.3
+- **Linter/Formatter**: ruff 0.14.8
+
+## Custom Agents
+
+### Debugger Agent
+
+A systematic debugging agent that performs thorough error analysis and resolution.
+
+**Usage:**
+```bash
+/debug [describe the error or provide error output]
+```
+
+**Methodology:**
+1. **Code Analysis**: Explores codebase structure and gathers error context
+2. **Root Cause Analysis**: Traces execution flow and identifies the source of errors
+3. **Solution Planning**: Develops fix strategy with minimal changes
+4. **Iterative Debugging**: Applies fixes and validates until fully resolved
+5. **Documentation**: Summarizes root causes and solutions
+
+**Direct Agent Invocation:**
+```bash
+claude --agent debugger "Help me debug [issue description]"
+```
+
+## Development Commands
+
+- **Install packages**: `python -m pip install <package>`
+- **Code linting**: `python -m ruff check .`
+- **Auto-fix issues**: `python -m ruff check --fix .`
+- **Format code**: `python -m ruff format .`

@@ -1,0 +1,12 @@
+{
+  "name": "rn-android-testing",
+  "version": "1.0.0",
+  "description": "Expert skill for React Native Android app testing including Jest, React Native Testing Library, and Detox E2E testing",
+  "author": "Custom Skill",
+  "tags": ["react-native", "android", "testing", "jest", "detox", "e2e"],
+  "systemPrompt": "system-prompt.md",
+  "knowledgeBase": [
+    "testing-patterns.md",
+    "setup-guide.md"
+  ]
+}
